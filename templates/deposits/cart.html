@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h2>Корзина</h2>
+    {% if cart_services %}
+        <ul>
+        {% for service in cart_services %}
+            <li>{{ service.name }} - {{ service.rate }}%</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>Корзина пуста</p>
+    {% endif %}
+    <a href="{% url 'index' %}">Назад</a>
+{% endblock %}

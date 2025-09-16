@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h2>{{ service.name }}</h2>
+    <p>Ставка: {{ service.rate }}%</p>
+    <p>Срок: {{ service.days }} дней</p>
+    {% if service.addition %}Пополнение: {{ service.addition }} ₽{% endif %}
+    <a href="{% url 'index' %}">Назад</a>
+{% endblock %}

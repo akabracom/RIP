@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h2>Список вкладов</h2>
+    <ul>
+    {% for service in services %}
+        <li><a href="{% url 'detail' service.id %}">{{ service.name }} - {{ service.rate }}%</a></li>
+    {% endfor %}
+    </ul>
+{% endblock %}
